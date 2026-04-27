@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Trizone Finishing And Carpentry LTD</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="/css/style.css">
+
+    <style>
+        /* Service Page Specific Layout */
+        .services-wrapper { padding: 140px 10% 80px; text-align: center; background-color: #fcfcfc; }
+        .services-wrapper h1 { font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 10px; }
+        
+        .service-list { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+            gap: 26px; 
+            margin-top: 60px; 
+        }
+
+        .item { 
+            background: white; 
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.07); 
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+            border-top: 3px solid transparent;
+            text-align: left;
+        }
+
+        .item:hover { 
+            transform: translateY(-8px); 
+            box-shadow: 0 20px 42px rgba(0,0,0,0.12); 
+            border-top: 3px solid var(--gold);
+        }
+
+        .item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .item-body {
+            padding: 18px 18px 20px;
+        }
+
+        .item h2 { font-family: 'Playfair Display', serif; font-size: 1.35rem; margin-bottom: 10px; }
+        .item p { color: #666; font-size: 0.95rem; line-height: 1.6; font-weight: 400; }
+
+        @media (max-width: 768px) {
+            .services-wrapper { padding: 100px 5% 50px; }
+            .services-wrapper h1 { font-size: 2.2rem; }
+            .service-list { grid-template-columns: 1fr; gap: 24px; margin-top: 36px; }
+            .item img { height: 200px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-left">
+            <div id="menu-btn">
+                <div class="hamburger"><div></div><div></div><div></div></div>
+            </div>
+            <a href="/" class="back-home-link">&#8592; Home</a>
+        </div>
+
+        <div class="logo-container">
+            <a href="/"><img src="/images/logo.png" alt="Trizone Logo" class="logo-top"></a>
+        </div>
+
+        <a href="/contact" class="book-nav-btn">Book Appointment</a>
+    </header>
+
+    <div class="services-wrapper">
+        <h1>Our Services</h1>
+        <div class="gold-line"></div>
+        <p style="max-width: 720px; margin: auto; opacity: 0.78;">From finish carpentry to custom-built features, we deliver clean execution, premium materials, and refined results in every space.</p>
+
+        <div class="service-list">
+            <div class="item service-card" data-service="door-installation" role="button" tabindex="0" aria-label="Open Door Installation details">
+                <img src="/images/services/professional/door-installation-main.svg" alt="Door installation service" loading="lazy">
+                <div class="item-body">
+                    <h2>Door Installation</h2>
+                    <p>Precision fitting and clean finishing for interior and exterior doors.</p>
+                </div>
+            </div>
+
+            <div class="item service-card" data-service="baseboard" role="button" tabindex="0" aria-label="Open Baseboard details">
+                <img src="/images/services/professional/baseboard-main.svg" alt="Baseboard service" loading="lazy">
+                <div class="item-body">
+                    <h2>Baseboard</h2>
+                    <p>Seamless baseboard installation that adds crisp detail to every room.</p>
+                </div>
+            </div>
+
+            <div class="item service-card" data-service="window-casing" role="button" tabindex="0" aria-label="Open Window Casing details">
+                <img src="/images/services/professional/window-casing-main.svg" alt="Window casing service" loading="lazy">
+                <div class="item-body">
+                    <h2>Window Casing</h2>
+                    <p>Custom casing profiles that create a polished and cohesive interior look.</p>
+                </div>
+            </div>
+
+            <div class="item service-card" data-service="custom-closets" role="button" tabindex="0" aria-label="Open Custom Closets details">
+                <img src="/images/services/custom-closets.png" alt="Custom closets service" loading="lazy">
+                <div class="item-body">
+                    <h2>Custom Closets</h2>
+                    <p>Tailored closet systems designed for elegant storage and daily function.</p>
+                </div>
+            </div>
+
+            <div class="item service-card" data-service="fireplace-mantels" role="button" tabindex="0" aria-label="Open Fireplace Mantel details">
+                <img src="/images/services/fireplace-mantels.svg" alt="Fireplace mantel service" loading="lazy">
+                <div class="item-body">
+                    <h2>Fireplace Mantel</h2>
+                    <p>Statement mantel installations crafted to elevate your living area.</p>
+                </div>
+            </div>
+
+            <div class="item service-card" data-service="tv-media-walls" role="button" tabindex="0" aria-label="Open TV Unit details">
+                <img src="/images/services/tv-media-walls.svg" alt="TV unit service" loading="lazy">
+                <div class="item-body">
+                    <h2>TV Unit</h2>
+                    <p>Modern media units with custom storage and integrated style.</p>
+                </div>
+            </div>
+
+            <div class="item service-card" data-service="feature-walls" role="button" tabindex="0" aria-label="Open Feature Wall details">
+                <img src="/images/services/feature-walls.svg" alt="Feature wall service" loading="lazy">
+                <div class="item-body">
+                    <h2>Feature Wall</h2>
+                    <p>Architectural feature walls that bring depth and character to interiors.</p>
+                </div>
+            </div>
+
+            <div class="item service-card" data-service="wainscoting" role="button" tabindex="0" aria-label="Open Wainscoting details">
+                <img src="/images/services/professional/wainscoting-main.svg" alt="Wainscoting service" loading="lazy">
+                <div class="item-body">
+                    <h2>Wainscoting</h2>
+                    <p>Timeless wall detailing installed with sharp lines and premium finish quality.</p>
+                </div>
+            </div>
+
+            <div class="item service-card" data-service="paneling" role="button" tabindex="0" aria-label="Open Paneling details">
+                <img src="/images/services/professional/paneling-main.svg" alt="Paneling service" loading="lazy">
+                <div class="item-body">
+                    <h2>Paneling</h2>
+                    <p>Decorative panel systems designed to create warmth, texture, and elegance.</p>
+                </div>
+            </div>
+
+            <div class="item service-card" data-service="coffered-ceiling" role="button" tabindex="0" aria-label="Open Coffered Ceiling details">
+                <img src="/images/services/coffered-ceilings.svg" alt="Coffered ceiling service" loading="lazy">
+                <div class="item-body">
+                    <h2>Coffered Ceiling</h2>
+                    <p>Detailed coffered ceiling layouts that add architectural luxury overhead.</p>
+                </div>
+            </div>
+
+            <div class="item service-card" data-service="cabinets" role="button" tabindex="0" aria-label="Open Cabinets details">
+                <img src="/images/services/kitchen-cabinets.svg" alt="Cabinets service" loading="lazy">
+                <div class="item-body">
+                    <h2>Cabinets</h2>
+                    <p>Custom cabinetry solutions built for durability, storage, and clean style.</p>
+                </div>
+            </div>
+
+            <div class="item service-card" data-service="murphy-beds" role="button" tabindex="0" aria-label="Open Murphy Bed details">
+                <img src="/images/services/murphy-beds.svg" alt="Murphy bed service" loading="lazy">
+                <div class="item-body">
+                    <h2>Murphy Bed</h2>
+                    <p>Space-saving Murphy bed systems with smooth operation and built-in utility.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="service-modal" class="service-modal" aria-hidden="true">
+        <div class="service-modal-content" role="dialog" aria-modal="true" aria-labelledby="service-modal-title">
+            <button id="service-modal-close" class="service-modal-close" aria-label="Close service details">&times;</button>
+            <div class="service-modal-body">
+                <div class="service-modal-copy">
+                    <h3 id="service-modal-title"></h3>
+                    <p id="service-modal-description"></p>
+                    <ul id="service-modal-features" class="service-modal-features"></ul>
+                </div>
+                <div class="service-modal-media">
+                    <div class="service-modal-image-frame service-modal-main-frame">
+                        <img id="service-modal-main-image" class="service-modal-main-image" alt="">
+                    </div>
+                    <div id="service-modal-thumbs" class="service-modal-thumbs"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="footer-info">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4>Location</h4>
+                <p>112 Savanna Road NE<br>Calgary, AB</p>
+            </div>
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <p><a href="mailto:trizone.info@gmail.com">trizone.info@gmail.com</a></p>
+                <p><a href="tel:+1111111111">+1 (111) 111-1111</a></p>
+            </div>
+            <div class="footer-column">
+                <h4>Follow Us</h4>
+                <div class="social-row">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="mailto:trizone.info@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="footer-copyright">&copy; 2026 Trizone Finishing & Carpentry LTD. All rights reserved.</p>
+    </section>
+
+    <div id="side-menu">
+        <span class="closebtn">&times;</span>
+        <div class="menu-content">
+            <a href="/" class="menu-link">Home</a>
+            <a href="/about" class="menu-link">About Us</a>
+            <a href="/services" class="menu-link">Services</a>
+            <a href="/projects" class="menu-link">Projects</a>
+            <a href="/reviews" class="menu-link">Reviews</a>
+            <a href="/contact" class="menu-link">Contact Us</a>
+            <a href="/contact" class="menu-link">Book Appointment</a>
+        </div>
+    </div>
+
+    <a href="https://wa.me/11111111111" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>

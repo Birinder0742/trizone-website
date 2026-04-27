@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Trizone Finishing And Carpentry LTD</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="/css/style.css">
+
+    <style>
+        /* Page-specific styling for the About content */
+        .about-container { padding: 120px 10% 60px; max-width: 1100px; margin: auto; }
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; margin-top: 40px; }
+        .about-text h1 { font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 20px; color: var(--dark); }
+        .about-img { width: 100%; border-radius: 12px; box-shadow: 0 15px 35px rgba(0,0,0,0.1); cursor: pointer; }
+        .stats-list { list-style: none; padding: 0; margin-top: 30px; }
+        .stats-list li { margin-bottom: 15px; font-size: 1.1rem; display: flex; align-items: center; }
+        .stats-list i { color: var(--gold); margin-right: 15px; font-size: 1.2rem; }
+
+        @media (max-width: 768px) {
+            .about-container { padding: 100px 5% 40px; }
+            .about-grid { grid-template-columns: 1fr; gap: 30px; }
+            .about-text h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-left">
+            <div id="menu-btn">
+                <div class="hamburger"><div></div><div></div><div></div></div>
+            </div>
+            <a href="/" class="back-home-link">&#8592; Home</a>
+        </div>
+        <div class="logo-container">
+            <a href="/"><img src="/images/logo.png" alt="Trizone Finishing And Carpentry LTD logo, link to home page" class="logo-top"></a>
+        </div>
+        <a href="/contact" class="book-nav-btn">Book Appointment</a>
+    </header>
+
+    <div class="about-container">
+        <div class="about-grid">
+            <div class="about-text">
+                <h1>Our Story</h1>
+                <div class="gold-line" style="margin: 0 0 30px 0;"></div>
+                <p><strong>Trizone Finishing And Carpentry LTD</strong> was built on integrity, precision, and pride in workmanship. To us, carpentry is not only construction - it is the craft of creating spaces that feel refined, functional, and lasting.</p>
+                <p>With extensive experience in high-end residential renovations, our team blends European craftsmanship with practical modern living to deliver exceptional results across Calgary.</p>
+                
+                <ul class="stats-list">
+                    <li><i class="fas fa-check-circle"></i> Specialists in complex architectural finishing details.</li>
+                    <li><i class="fas fa-check-circle"></i> Premium materials selected for durability and style.</li>
+                    <li><i class="fas fa-check-circle"></i> Reliable delivery with consistent communication.</li>
+                </ul>
+            </div>
+            <div>
+                     <img src="/images/Our%20story.png" alt="Interior carpentry work by Trizone" class="about-img image-preview-trigger" data-preview-src="/images/Our%20story.png" role="button" tabindex="0" aria-label="View Our Story image in full screen">
+            </div>
+        </div>
+    </div>
+
+    <div id="image-modal" class="image-modal" aria-hidden="true">
+        <div class="image-modal-content" role="dialog" aria-modal="true" aria-label="Image preview">
+            <button id="image-modal-close" class="image-modal-close" aria-label="Close image preview">&times;</button>
+            <img id="image-modal-image" src="" alt="">
+        </div>
+    </div>
+
+    <section class="footer-info">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4>Location</h4>
+                <p>112 Savanna Road NE<br>Calgary, AB</p>
+            </div>
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <p><a href="mailto:trizone.info@gmail.com">trizone.info@gmail.com</a></p>
+                <p><a href="tel:+1111111111">+1 (111) 111-1111</a></p>
+            </div>
+            <div class="footer-column">
+                <h4>Follow Us</h4>
+                <div class="social-row">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="mailto:trizone.info@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="footer-copyright">&copy; 2026 Trizone Finishing & Carpentry LTD. All rights reserved.</p>
+    </section>
+
+    <div id="side-menu">
+        <span class="closebtn">&times;</span>
+        <div class="menu-content">
+            <a href="/" class="menu-link">Home</a>
+            <a href="/about" class="menu-link">About Us</a>
+            <a href="/services" class="menu-link">Services</a>
+            <a href="/projects" class="menu-link">Projects</a>
+            <a href="/reviews" class="menu-link">Reviews</a>
+            <a href="/contact" class="menu-link">Contact Us</a>
+            <a href="/contact" class="menu-link">Book Appointment</a>
+        </div>
+    </div>
+
+    <a href="https://wa.me/11111111111" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>

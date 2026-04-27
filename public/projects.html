@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Projects | Trizone Finishing And Carpentry LTD</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="/css/style.css">
+
+    <style>
+        .projects-wrapper { padding: 140px 10% 80px; }
+        .projects-header { text-align: center; margin-bottom: 60px; }
+        .projects-header h1 { font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 10px; }
+
+        /* PROJECT FEATURE CARDS */
+        .project-card {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 100px;
+            align-items: center;
+        }
+
+        /* Alternate layout for every second project */
+        .project-card.reverse { direction: rtl; }
+        .project-card.reverse .project-info { direction: ltr; }
+
+        .project-image {
+            position: relative;
+            overflow: hidden;
+            border-radius: 4px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .project-image img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .project-image:hover img { transform: scale(1.03); }
+
+        .project-info h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            color: var(--dark);
+        }
+
+        .project-tag {
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .project-info p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .view-gallery-link {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            border-bottom: 2px solid var(--gold);
+            padding-bottom: 5px;
+            transition: 0.3s;
+        }
+
+        .view-gallery-link:hover { color: var(--gold); }
+
+        @media (max-width: 992px) {
+            .project-card, .project-card.reverse { 
+                grid-template-columns: 1fr; 
+                direction: ltr;
+                gap: 30px;
+            }
+            .project-image img { height: 350px; }
+        }
+
+        @media (max-width: 768px) {
+            .projects-wrapper { padding: 100px 5% 50px; }
+            .projects-header h1 { font-size: 2.2rem; }
+            .project-card { margin-bottom: 60px; }
+            .project-image img { height: 240px; }
+            .project-info h2 { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-left">
+            <div id="menu-btn">
+                <div class="hamburger"><div></div><div></div><div></div></div>
+            </div>
+            <a href="/" class="back-home-link">&#8592; Home</a>
+        </div>
+        <div class="logo-container">
+            <a href="/"><img src="/images/logo.png" alt="Trizone Logo" class="logo-top"></a>
+        </div>
+        <a href="/contact" class="book-nav-btn">Book Appointment</a>
+    </header>
+
+    <div class="projects-wrapper">
+        <div class="projects-header">
+            <h1>Featured Work</h1>
+            <div class="gold-line"></div>
+            <p style="opacity: 0.7;">Selected case studies highlighting thoughtful design, craftsmanship, and finish quality.</p>
+        </div>
+
+        <div class="project-card">
+            <div class="project-image">
+                <img src="/images/Feature%20Work%20Pictures%20/Modren%20Basement%20finishing.png" alt="Modern Basement Finishing">
+            </div>
+            <div class="project-info">
+                <span class="project-tag">Basement Evolution</span>
+                <h2>The Savanna Legal Suite</h2>
+                <p>A full transformation of an unfinished basement into a sophisticated two-bedroom legal suite, complete with custom lighting details, premium flooring, and precise architectural trim.</p>
+                <a href="/gallery" class="view-gallery-link">View Project Gallery</a>
+            </div>
+        </div>
+
+        <div class="project-card reverse">
+            <div class="project-image">
+                <img src="/images/Home.png" alt="Custom Kitchen Renovation">
+            </div>
+            <div class="project-info">
+                <span class="project-tag">Kitchen Craftsmanship</span>
+                <h2>Aspen Ridge Estate</h2>
+                <p>This high-end kitchen renovation included floor-to-ceiling custom cabinetry, a bespoke walnut island, and seamless crown detailing for a clean, elevated finish.</p>
+                <a href="/gallery" class="view-gallery-link">View Project Gallery</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-image">
+                <img src="/images/Home.png" alt="Architectural Finishing">
+            </div>
+            <div class="project-info">
+                <span class="project-tag">Finishing Detail</span>
+                <h2>Heritage Park Molding</h2>
+                <p>We delivered complete architectural finishing for this heritage-inspired home, including custom wainscoting, detailed mantel work, and statement entryway paneling.</p>
+                <a href="/gallery" class="view-gallery-link">View Project Gallery</a>
+            </div>
+        </div>
+
+    </div>
+
+    <section class="footer-info">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4>Location</h4>
+                <p>112 Savanna Road NE<br>Calgary, AB</p>
+            </div>
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <p><a href="mailto:trizone.info@gmail.com">trizone.info@gmail.com</a></p>
+                <p><a href="tel:+1111111111">+1 (111) 111-1111</a></p>
+            </div>
+            <div class="footer-column">
+                <h4>Follow Us</h4>
+                <div class="social-row">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="mailto:trizone.info@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="footer-copyright">&copy; 2026 Trizone Finishing & Carpentry LTD. All rights reserved.</p>
+    </section>
+
+    <div id="side-menu">
+        <span class="closebtn">&times;</span>
+        <div class="menu-content">
+            <a href="/" class="menu-link">Home</a>
+            <a href="/about" class="menu-link">About Us</a>
+            <a href="/services" class="menu-link">Services</a>
+            <a href="/projects" class="menu-link">Projects</a>
+            <a href="/reviews" class="menu-link">Reviews</a>
+            <a href="/contact" class="menu-link">Contact Us</a>
+            <a href="/contact" class="menu-link">Book Appointment</a>
+        </div>
+    </div>
+
+    <a href="https://wa.me/11111111111" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>

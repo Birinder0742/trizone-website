@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Fireplace Mantel Project</title>
+  <desc id="desc">Showcase placeholder for fireplace mantel craftsmanship.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6ede9"/>
+      <stop offset="100%" stop-color="#d7bfb4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="250" y="230" width="700" height="390" fill="#f9f7f5"/>
+  <rect x="290" y="280" width="620" height="40" fill="#8f6848"/>
+  <rect x="360" y="320" width="480" height="250" fill="#2f2f2f"/>
+  <polygon points="600,360 545,470 655,470" fill="#ff8c00"/>
+  <polygon points="600,400 565,500 635,500" fill="#ffb347"/>
+  <text x="600" y="720" text-anchor="middle" fill="#2b1f15" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="700">Fireplace Mantels</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Baseboard">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#dce9d6"/><stop offset="100%" stop-color="#6f8f64"/></linearGradient></defs>
+  <rect width="1200" height="800" fill="#f8fafc"/>
+  <rect x="40" y="60" width="1120" height="680" rx="26" fill="url(#g)"/>
+  <rect x="120" y="180" width="960" height="360" rx="12" fill="#ffffff" fill-opacity="0.9"/>
+  <rect x="120" y="560" width="960" height="44" rx="8" fill="#1f2937"/>
+  <text x="160" y="680" font-family="Arial, sans-serif" font-size="52" font-weight="700" fill="#111827">Baseboard</text>
+  <text x="160" y="724" font-family="Arial, sans-serif" font-size="28" fill="#334155">Crisp transitions and trim detail</text>
+</svg>

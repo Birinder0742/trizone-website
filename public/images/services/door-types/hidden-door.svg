@@ -1,0 +1,6 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hidden Door">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e5e1da"/><stop offset="100%" stop-color="#8b8376"/></linearGradient></defs>
+  <rect width="1200" height="800" fill="#f8fafc"/><rect x="60" y="80" width="1080" height="640" rx="24" fill="url(#g)"/>
+  <rect x="180" y="160" width="540" height="460" fill="#d6d3d1"/><rect x="360" y="160" width="180" height="460" fill="#cdc7be"/>
+  <text x="760" y="360" font-family="Arial" font-size="58" font-weight="700" fill="#111827">Hidden Door</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bi-pass Door">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#dce7f7"/><stop offset="100%" stop-color="#6f88ab"/></linearGradient></defs>
+  <rect width="1200" height="800" fill="#f8fafc"/><rect x="60" y="80" width="1080" height="640" rx="24" fill="url(#g)"/>
+  <rect x="220" y="180" width="280" height="420" rx="10" fill="#f8fafc"/><rect x="390" y="180" width="280" height="420" rx="10" fill="#e2e8f0"/>
+  <text x="720" y="360" font-family="Arial" font-size="58" font-weight="700" fill="#111827">Bi-pass Door</text>
+</svg>

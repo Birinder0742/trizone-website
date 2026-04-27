@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Wainscoting Project</title>
+  <desc id="desc">Showcase placeholder for wainscoting and decorative paneling.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3efe8"/>
+      <stop offset="100%" stop-color="#d9cfbf"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="120" y="130" width="960" height="540" fill="#fff"/>
+  <rect x="120" y="430" width="960" height="240" fill="#f3eee6"/>
+  <rect x="180" y="470" width="180" height="160" fill="#dfd1be"/>
+  <rect x="390" y="470" width="180" height="160" fill="#dfd1be"/>
+  <rect x="600" y="470" width="180" height="160" fill="#dfd1be"/>
+  <rect x="810" y="470" width="180" height="160" fill="#dfd1be"/>
+  <text x="600" y="720" text-anchor="middle" fill="#2b1f15" font-family="Inter, Arial, sans-serif" font-size="50" font-weight="700">Wainscoting Paneling</text>
+</svg>
